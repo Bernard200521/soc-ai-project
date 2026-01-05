@@ -1,0 +1,675 @@
+[
+    {
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-25 18:36:28",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 18:40:02",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:28",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-25 20:59:45",
+        "log": "Base64-encoded PowerShell command detected on endpoint WIN-DEV-22",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-25 21:02:55",
+        "log": "Unusual login time detected for user john.doe outside normal working hours",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Base64-encoded PowerShell command detected on endpoint WIN-DEV-22",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:43",
+        "log": "Unusual login time detected for user john.doe outside normal working hours",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:41:59",
+        "log": "Privilege escalation attempt detected via sudo abuse by non-admin user",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 12:42:41",
+        "log": "Configuration file modified in non-critical service",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:26",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:27",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:27",
+        "log": "Base64-encoded PowerShell command detected on endpoint WIN-DEV-22",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:27",
+        "log": "Unusual login time detected for user john.doe outside normal working hours",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:27",
+        "log": "Privilege escalation attempt detected via sudo abuse by non-admin user",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:27",
+        "log": "Configuration file modified in non-critical service",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2025-12-26 13:20:45",
+        "log": "Successful SSH login from previously unseen IP address",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Base64-encoded PowerShell command detected on endpoint WIN-DEV-22",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:21",
+        "log": "Unusual login time detected for user john.doe outside normal working hours",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:22",
+        "log": "Privilege escalation attempt detected via sudo abuse by non-admin user",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:22",
+        "log": "Configuration file modified in non-critical service",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:22",
+        "log": "Successful SSH login from previously unseen IP address",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-01 19:22:53",
+        "log": "XSS payload detected in HTTP request from 198.51.100.23",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+        "threat_type": "Brute Force Attack",
+        "severity": "Medium",
+        "recommended_action": "Block IP and enforce MFA"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "Outbound connection to known C2 server 198.51.100.23",
+        "threat_type": "C2 Communication",
+        "severity": "High",
+        "recommended_action": "Isolate host and block IOC"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "Malware signature detected by endpoint protection",
+        "threat_type": "Malware Detection",
+        "severity": "High",
+        "recommended_action": "Quarantine host and run EDR scan"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "Suspicious PowerShell execution with encoded command",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "User downloaded executable from unknown external URL",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "USB storage device connected on restricted workstation",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "wmic process call create powershell.exe",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "SMB authentication attempts observed across multiple hosts",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:14",
+        "log": "Nmap scan detected targeting internal network range 10.0.0.0/24",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "Base64-encoded PowerShell command detected on endpoint WIN-DEV-22",
+        "threat_type": "Suspicious Script Execution",
+        "severity": "Medium",
+        "recommended_action": "Investigate process tree"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "Unusual login time detected for user john.doe outside normal working hours",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "Privilege escalation attempt detected via sudo abuse by non-admin user",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "Configuration file modified in non-critical service",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "Successful SSH login from previously unseen IP address",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:15",
+        "log": "XSS payload detected in HTTP request from 198.51.100.23",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:28",
+        "log": "SQL injection attempt detected in login form",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    },
+    {
+        "timestamp": "2026-01-05 11:54:28",
+        "log": "XSS payload detected in HTTP request from 198.51.100.23",
+        "threat_type": "Suspicious Activity",
+        "severity": "Low",
+        "recommended_action": "Manual SOC review required"
+    }
+]

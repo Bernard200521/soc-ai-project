@@ -1,0 +1,4 @@
+Jan 18 13:10:05 server2 sshd[2048]: Failed password for user guest from 192.168.1.50
+Jan 18 13:12:00 server2 sshd[2049]: Port scan detected from 192.168.1.100
+Jan 18 13:15:00 server2 sshd[2050]: Successful login for user guest from 192.168.1.50
+

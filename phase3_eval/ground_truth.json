@@ -1,0 +1,17 @@
+[
+  {
+    "log": "Failed SSH login from IP 203.0.113.45 on port 22",
+    "threat_type": "Brute Force Attack",
+    "severity": "Medium"
+  },
+  {
+    "log": "Outbound connection to known C2 server 198.51.100.23",
+    "threat_type": "C2 Communication",
+    "severity": "High"
+  },
+  {
+    "log": "Malware signature detected by endpoint protection",
+    "threat_type": "Malware Detection",
+    "severity": "High"
+  }
+]

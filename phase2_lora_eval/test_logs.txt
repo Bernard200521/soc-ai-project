@@ -1,0 +1,31 @@
+Failed SSH login from IP 203.0.113.45 on port 22
+Outbound connection to known C2 server 198.51.100.23
+Malware signature detected by endpoint protection
+
+Suspicious PowerShell execution with encoded command
+
+User downloaded executable from unknown external URL
+
+USB storage device connected on restricted workstation
+
+wmic process call create powershell.exe
+
+SMB authentication attempts observed across multiple hosts
+
+Nmap scan detected targeting internal network range 10.0.0.0/24
+
+Base64-encoded PowerShell command detected on endpoint WIN-DEV-22
+
+Unusual login time detected for user john.doe outside normal working hours
+
+Privilege escalation attempt detected via sudo abuse by non-admin user
+
+Configuration file modified in non-critical service
+
+Successful SSH login from previously unseen IP address
+
+XSS payload detected in HTTP request from 198.51.100.23
+
+SQL injection attempt detected in login form
+XSS payload detected in HTTP request from 198.51.100.23
+

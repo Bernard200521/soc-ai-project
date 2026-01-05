@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+venv311/
+
+# Model weights and LoRA adapters
+soc-lora-model/
+soc-lora-opt-350m/
+tinyllama-lora/
+*.pt
+*.bin
+*.ckpt
+
+# Runtime / generated files
+__pycache__/
+*.log
+realtime_logs.txt
+analysis_report.json
+
+# Environment variables
+.env
+
+phase3_dashboard/frontend/node_modules/
+phase3_dashboard/frontend/build/
+
+phase3_dashboard/backend/node_modules/
+
+

@@ -1,0 +1,25 @@
+Failed SSH login from IP 185.220.101.5 on port 22
+Multiple failed login attempts detected for admin account
+Outbound connection to known malicious IP 91.92.250.15
+Suspicious PowerShell execution with encoded command
+User downloaded executable from unknown external URL
+Unusual DNS query pattern detected from host WS-23
+RDP connection attempt from blacklisted country
+Email attachment detected with macro-enabled document
+High volume of ICMP packets indicating possible DDoS
+File encryption activity detected on multiple endpoints
+Unauthorized access attempt to database server
+Privilege escalation attempt using sudo
+Malware signature detected by endpoint protection
+Suspicious registry modification detected
+Possible data exfiltration via FTP
+Repeated port scanning activity from single IP
+Abnormal HTTP requests indicating brute-force attack
+New device joined network without authentication
+Suspicious scheduled task creation on host WS-10
+Unusual outbound SMTP traffic detected
+Exploit attempt detected in web application logs
+Failed VPN connection attempts from multiple users
+SQL injection attempt blocked by WAF
+Unauthorized cloud storage access detected
+Anomalous system reboot sequence observed

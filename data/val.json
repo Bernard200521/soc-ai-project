@@ -1,0 +1,198 @@
+[
+  {
+    "log": "Failed login attempt detected from IP 10.0.0.25",
+    "response": "{\"Threat Type\": \"Brute Force Login Attempt\", \"Severity\": \"High\", \"Recommended Action\": \"Block the IP temporarily, alert security team, monitor login attempts.\"}"
+  },
+  {
+    "log": "Unusual outbound traffic to unknown IP 192.168.5.10",
+    "response": "{\"Threat Type\": \"Suspicious Network Activity\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate destination IP, block if malicious, review firewall logs.\"}"
+  },
+  {
+    "log": "Malware signature detected on endpoint device",
+    "response": "{\"Threat Type\": \"Malware Detected\", \"Severity\": \"Critical\", \"Recommended Action\": \"Isolate affected device, run full malware scan, notify incident response team.\"}"
+  },
+  {
+    "log": "Unauthorized access to cloud storage bucket detected",
+    "response": "{\"Threat Type\": \"Cloud Account Compromise\", \"Severity\": \"High\", \"Recommended Action\": \"Restrict access, audit activity, alert SOC.\"}"
+  },
+  {
+    "log": "Multiple failed VPN logins detected",
+    "response": "{\"Threat Type\": \"VPN Brute Force Attempt\", \"Severity\": \"High\", \"Recommended Action\": \"Block offending IP, monitor account, alert SOC.\"}"
+  },
+  {
+    "log": "Suspicious admin privilege escalation observed",
+    "response": "{\"Threat Type\": \"Unauthorized Privilege Escalation\", \"Severity\": \"High\", \"Recommended Action\": \"Revert changes, audit user activity, alert SOC.\"}"
+  },
+  {
+    "log": "Endpoint connecting to known malicious domain",
+    "response": "{\"Threat Type\": \"C2 Communication\", \"Severity\": \"Critical\", \"Recommended Action\": \"Isolate host, block domain, investigate malware presence.\"}"
+  },
+  {
+    "log": "Abnormal file access pattern on financial database",
+    "response": "{\"Threat Type\": \"Potential Insider Threat\", \"Severity\": \"High\", \"Recommended Action\": \"Audit user activity, monitor sensitive files, alert SOC.\"}"
+  },
+  {
+    "log": "Malicious macro detected in document opened by user",
+    "response": "{\"Threat Type\": \"Malware via Document Macro\", \"Severity\": \"Medium\", \"Recommended Action\": \"Quarantine file, alert user, scan endpoint.\"}"
+  },
+  {
+    "log": "Unusual HTTP request patterns detected on web app",
+    "response": "{\"Threat Type\": \"Web Application Attack\", \"Severity\": \"Medium\", \"Recommended Action\": \"Block requests, investigate logs, patch vulnerabilities.\"}"
+  },
+  {
+    "log": "Suspicious PowerShell script executed",
+    "response": "{\"Threat Type\": \"Potential Malware Download\", \"Severity\": \"High\", \"Recommended Action\": \"Terminate script, scan endpoint, alert SOC.\"}"
+  },
+  {
+    "log": "Unexpected process listening on high-numbered ports",
+    "response": "{\"Threat Type\": \"Suspicious Network Listening\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate process, terminate if unauthorized, alert SOC.\"}"
+  },
+  {
+    "log": "Unauthorized system configuration change detected",
+    "response": "{\"Threat Type\": \"Configuration Tampering\", \"Severity\": \"High\", \"Recommended Action\": \"Revert changes, audit user, alert SOC.\"}"
+  },
+  {
+    "log": "Unusual download of sensitive files detected",
+    "response": "{\"Threat Type\": \"Data Exfiltration\", \"Severity\": \"High\", \"Recommended Action\": \"Block download, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "Endpoint detected running unknown executable",
+    "response": "{\"Threat Type\": \"Potential Malware\", \"Severity\": \"Medium\", \"Recommended Action\": \"Terminate process, investigate, run malware scan.\"}"
+  },
+  {
+    "log": "Suspicious login during off-hours detected",
+    "response": "{\"Threat Type\": \"Suspicious Login\", \"Severity\": \"Medium\", \"Recommended Action\": \"Verify user identity, alert SOC, monitor account activity.\"}"
+  },
+  {
+    "log": "Unauthorized USB device connected",
+    "response": "{\"Threat Type\": \"Unauthorized Device\", \"Severity\": \"Medium\", \"Recommended Action\": \"Disconnect device, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "Abnormal outbound network traffic observed",
+    "response": "{\"Threat Type\": \"Suspicious Network Activity\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate traffic, block malicious connections, alert SOC.\"}"
+  },
+  {
+    "log": "Endpoint attempting connection to TOR network",
+    "response": "{\"Threat Type\": \"Potential Data Exfiltration\", \"Severity\": \"High\", \"Recommended Action\": \"Isolate host, investigate network activity, alert SOC.\"}"
+  },
+  {
+    "log": "Multiple failed authentication attempts on VPN",
+    "response": "{\"Threat Type\": \"VPN Brute Force Attack\", \"Severity\": \"High\", \"Recommended Action\": \"Block IP, alert SOC, review VPN logs.\"}"
+  },
+  {
+    "log": "Suspicious outbound SMTP traffic detected",
+    "response": "{\"Threat Type\": \"Compromised Email Account\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate account, limit sending, alert IT.\"}"
+  },
+  {
+    "log": "Unauthorized creation of privileged account",
+    "response": "{\"Threat Type\": \"Privilege Escalation\", \"Severity\": \"High\", \"Recommended Action\": \"Disable account, audit activity, alert SOC.\"}"
+  },
+  {
+    "log": "Potential ransomware file activity detected",
+    "response": "{\"Threat Type\": \"Ransomware\", \"Severity\": \"Critical\", \"Recommended Action\": \"Isolate endpoint, restore from backup, alert incident response team.\"}"
+  },
+  {
+    "log": "Unexpected endpoint reboot detected",
+    "response": "{\"Threat Type\": \"Potential Malware or Misconfiguration\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate cause, check logs, monitor endpoint.\"}"
+  },
+  {
+    "log": "Abnormal login attempts on admin panel",
+    "response": "{\"Threat Type\": \"Brute Force Web Login\", \"Severity\": \"High\", \"Recommended Action\": \"Block IP, alert admin, review login logs.\"}"
+  },
+  {
+    "log": "Unusual DNS request volume detected",
+    "response": "{\"Threat Type\": \"Suspicious DNS Activity\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate DNS requests, block malicious domains, alert SOC.\"}"
+  },
+  {
+    "log": "Unauthorized change detected in firewall rules",
+    "response": "{\"Threat Type\": \"Unauthorized Network Change\", \"Severity\": \"High\", \"Recommended Action\": \"Revert changes, audit user, alert SOC.\"}"
+  },
+  {
+    "log": "Suspicious executable running from temp folder",
+    "response": "{\"Threat Type\": \"Potential Malware\", \"Severity\": \"Medium\", \"Recommended Action\": \"Terminate executable, investigate, run malware scan, alert SOC.\"}"
+  },
+  {
+    "log": "Multiple phishing emails received by users",
+    "response": "{\"Threat Type\": \"Phishing Campaign\", \"Severity\": \"Medium\", \"Recommended Action\": \"Quarantine emails, alert users, investigate sender.\"}"
+  },
+  {
+    "log": "Unexpected privileged process started on endpoint",
+    "response": "{\"Threat Type\": \"Unauthorized Privilege Escalation\", \"Severity\": \"High\", \"Recommended Action\": \"Terminate process, audit user, alert SOC.\"}"
+  },
+  {
+    "log": "Suspicious lateral movement detected across endpoints",
+    "response": "{\"Threat Type\": \"Lateral Movement\", \"Severity\": \"High\", \"Recommended Action\": \"Isolate affected endpoints, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "High CPU and memory usage from unknown process",
+    "response": "{\"Threat Type\": \"Potential Malware\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate process, terminate if unauthorized, run malware scan.\"}"
+  },
+  {
+    "log": "Suspicious remote desktop session detected",
+    "response": "{\"Threat Type\": \"Unauthorized RDP Access\", \"Severity\": \"High\", \"Recommended Action\": \"Terminate session, block IP, alert SOC.\"}"
+  },
+  {
+    "log": "Abnormal system process behavior observed",
+    "response": "{\"Threat Type\": \"Potential Malware\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate process, run malware scan, alert SOC.\"}"
+  },
+  {
+    "log": "Unauthorized access attempt to sensitive folder",
+    "response": "{\"Threat Type\": \"Unauthorized File Access\", \"Severity\": \"High\", \"Recommended Action\": \"Restrict access, audit folder, alert SOC.\"}"
+  },
+  {
+    "log": "Endpoint communicating with known malicious IP",
+    "response": "{\"Threat Type\": \"C2 Communication\", \"Severity\": \"Critical\", \"Recommended Action\": \"Isolate host, investigate traffic, alert SOC.\"}"
+  },
+  {
+    "log": "Abnormal outbound network traffic detected",
+    "response": "{\"Threat Type\": \"Suspicious Network Activity\", \"Severity\": \"Medium\", \"Recommended Action\": \"Investigate traffic, block malicious connections, alert SOC.\"}"
+  },
+  {
+    "log": "Unauthorized system configuration changes detected",
+    "response": "{\"Threat Type\": \"Configuration Tampering\", \"Severity\": \"High\", \"Recommended Action\": \"Revert changes, audit user, alert SOC.\"}"
+  },
+  {
+    "log": "Suspicious email attachment opened",
+    "response": "{\"Threat Type\": \"Phishing Attempt\", \"Severity\": \"Medium\", \"Recommended Action\": \"Alert user, quarantine attachment, run malware scan.\"}"
+  },
+  {
+    "log": "Unusual download of sensitive files",
+    "response": "{\"Threat Type\": \"Data Exfiltration\", \"Severity\": \"High\", \"Recommended Action\": \"Block download, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "Unexpected new service installed on endpoint",
+    "response": "{\"Threat Type\": \"Unauthorized Software Installation\", \"Severity\": \"Medium\", \"Recommended Action\": \"Uninstall service, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "Unauthorized creation of privileged account",
+    "response": "{\"Threat Type\": \"Privilege Escalation\", \"Severity\": \"High\", \"Recommended Action\": \"Disable account, audit activity, alert SOC.\"}"
+  },
+  {
+    "log": "Suspicious command line execution detected",
+    "response": "{\"Threat Type\": \"Potential Malware Activity\", \"Severity\": \"High\", \"Recommended Action\": \"Terminate process, investigate command, alert SOC.\"}"
+  },
+  {
+    "log": "Unexpected privileged process started",
+    "response": "{\"Threat Type\": \"Unauthorized Privilege Escalation\", \"Severity\": \"High\", \"Recommended Action\": \"Terminate process, audit user, alert SOC.\"}"
+  },
+  {
+    "log": "Potential insider data transfer detected",
+    "response": "{\"Threat Type\": \"Insider Threat\", \"Severity\": \"High\", \"Recommended Action\": \"Investigate user, restrict sensitive data access, alert SOC.\"}"
+  },
+  {
+    "log": "Multiple malware alerts triggered on endpoint devices",
+    "response": "{\"Threat Type\": \"Malware Infection\", \"Severity\": \"High\", \"Recommended Action\": \"Isolate endpoints, run full malware scan, alert SOC.\"}"
+  },
+  {
+    "log": "Abnormal login attempts outside normal hours",
+    "response": "{\"Threat Type\": \"Suspicious Login\", \"Severity\": \"Medium\", \"Recommended Action\": \"Verify user identity, alert SOC, monitor account.\"}"
+  },
+  {
+    "log": "Unauthorized USB device connected to workstation",
+    "response": "{\"Threat Type\": \"Unauthorized Device\", \"Severity\": \"Medium\", \"Recommended Action\": \"Disconnect device, investigate user, alert SOC.\"}"
+  },
+  {
+    "log": "Potential ransomware activity detected on endpoint",
+    "response": "{\"Threat Type\": \"Ransomware\", \"Severity\": \"Critical\", \"Recommended Action\": \"Isolate endpoint, restore from backup, alert incident response team.\"}"
+  }
+]

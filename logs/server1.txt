@@ -1,0 +1,5 @@
+Jan 18 12:34:56 server1 sshd[1024]: Failed password for root from 192.168.1.10
+Jan 18 12:36:20 server1 sshd[1025]: Successful login for user admin from 192.168.1.2
+Jan 18 12:40:00 server1 sshd[1026]: Multiple failed login attempts for root from 192.168.1.10
+Jan 18 15:20:00 server1 sshd: Failed password for root from 8.8.8.8
+Jan 18 15:30:00 server1 sshd[3000]: Failed password for root from 192.168.1.99

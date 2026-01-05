@@ -1,0 +1,152 @@
+[
+  {
+    "log": "Failed SSH login from IP 185.220.101.5 on port 22",
+    "threat_type": "Brute Force Attack",
+    "severity": "Medium",
+    "recommended_action": "Block IP and enforce MFA"
+  },
+  {
+    "log": "Multiple failed login attempts detected for admin account",
+    "threat_type": "Brute Force Attack",
+    "severity": "Medium",
+    "recommended_action": "Block IP and enforce MFA"
+  },
+  {
+    "log": "Outbound connection to known malicious IP 91.92.250.15",
+    "threat_type": "Malicious Outbound Traffic",
+    "severity": "High",
+    "recommended_action": "Block destination IP and investigate host"
+  },
+  {
+    "log": "Suspicious PowerShell execution with encoded command",
+    "threat_type": "Command and Control",
+    "severity": "High",
+    "recommended_action": "Terminate process and isolate endpoint"
+  },
+  {
+    "log": "User downloaded executable from unknown external URL",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Unusual DNS query pattern detected from host WS-23",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "RDP connection attempt from blacklisted country",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Email attachment detected with macro-enabled document",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "High volume of ICMP packets indicating possible DDoS",
+    "threat_type": "DDoS Attack",
+    "severity": "High",
+    "recommended_action": "Apply rate limiting and firewall controls"
+  },
+  {
+    "log": "File encryption activity detected on multiple endpoints",
+    "threat_type": "Ransomware Activity",
+    "severity": "Critical",
+    "recommended_action": "Isolate systems and initiate IR procedure"
+  },
+  {
+    "log": "Unauthorized access attempt to database server",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Privilege escalation attempt using sudo",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Malware signature detected by endpoint protection",
+    "threat_type": "Malware Activity",
+    "severity": "High",
+    "recommended_action": "Quarantine host and run full AV scan"
+  },
+  {
+    "log": "Suspicious registry modification detected",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Possible data exfiltration via FTP",
+    "threat_type": "Data Exfiltration",
+    "severity": "High",
+    "recommended_action": "Block protocol and monitor outbound traffic"
+  },
+  {
+    "log": "Repeated port scanning activity from single IP",
+    "threat_type": "Reconnaissance",
+    "severity": "Medium",
+    "recommended_action": "Block IP and alert SOC"
+  },
+  {
+    "log": "Abnormal HTTP requests indicating brute-force attack",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "New device joined network without authentication",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Suspicious scheduled task creation on host WS-10",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Unusual outbound SMTP traffic detected",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Exploit attempt detected in web application logs",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Failed VPN connection attempts from multiple users",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "SQL injection attempt blocked by WAF",
+    "threat_type": "Web Application Attack",
+    "severity": "High",
+    "recommended_action": "Review WAF rules and inspect logs"
+  },
+  {
+    "log": "Unauthorized cloud storage access detected",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  },
+  {
+    "log": "Anomalous system reboot sequence observed",
+    "threat_type": "Suspicious Activity",
+    "severity": "Low",
+    "recommended_action": "Monitor and investigate if repeated"
+  }
+]
